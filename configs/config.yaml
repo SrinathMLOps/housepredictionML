@@ -1,0 +1,39 @@
+data:
+  raw_path: "data/raw/pp-2023.csv"
+  processed_path: "data/processed/cleaned_data.csv"
+  test_size: 0.2
+  random_state: 42
+
+features:
+  numerical:
+    - sqft
+    - bedrooms
+    - bathrooms
+    - age
+    - lot_size
+  categorical:
+    - neighborhood
+    - style
+    - location
+    - condition
+  target: "price"
+
+model:
+  type: "xgboost"  # options: linear, random_forest, xgboost
+  params:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+    random_state: 42
+
+mlflow:
+  experiment_name: "house_price_prediction"
+  tracking_uri: "mlruns"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+
+monitoring:
+  drift_threshold: 0.05
+  reference_data_path: "data/processed/reference_data.csv"
