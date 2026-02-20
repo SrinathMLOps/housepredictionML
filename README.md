@@ -3,6 +3,14 @@
 ## Project Overview
 Complete end-to-end machine learning project for predicting house prices using regression models. Includes data pipeline, model training with MLflow, FastAPI deployment, Docker containerization, and production deployment options.
 
+## 📊 Dataset Source
+
+This project uses the UK House Price Paid Data from the UK Government:
+- **Source**: [UK Government - Price Paid Data Downloads](https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads)
+- **Dataset**: `pp-2023.csv` (Price Paid Data for 2023)
+- **Description**: Contains residential property sales in England and Wales submitted to HM Land Registry for registration
+- **License**: Open Government Licence v3.0
+
 ## 🎯 What You'll Build
 
 - Data pipeline with cleaning and feature engineering
